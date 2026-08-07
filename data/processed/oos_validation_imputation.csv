@@ -1,0 +1,7 @@
+"station_code","date","temp_mean_actual_raw","temp_mean_actual","validation_value_source"
+"COR",2025-11-12,NA,10.6850122836744,"Historical cross-station regression"
+"COR",2025-11-13,NA,10.906770434096,"Historical cross-station regression"
+"RHO",2026-01-30,NA,4.65158888570526,"Historical cross-station regression"
+"RHO",2026-01-31,NA,5.53065743879208,"Historical cross-station regression"
+"RHO",2026-02-01,NA,3.80416203563809,"Historical cross-station regression"
+"RHO",2026-02-02,NA,4.10526756601517,"Historical cross-station regression"

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or case study, please cite it as below."
+title: "Calendar Consistency and Spatial Dependence in Weather Derivatives Pricing"
+type: software
+authors:
+  - family-names: Cuccurullo
+    given-names: Maria
+    email: cuccurullomaria779@gmail.com
+version: 1.0.0
+date-released: 2026-08-07
+url: "https://github.com/cuccurullomaria779-sys/weather-derivatives-milano-cortina-2026"
+repository-code: "https://github.com/cuccurullomaria779-sys/weather-derivatives-milano-cortina-2026"
+keywords:
+  - weather derivatives
+  - actuarial science
+  - Monte Carlo
+  - temperature modelling
+  - spatial dependence
+  - climate risk
+  - model validation

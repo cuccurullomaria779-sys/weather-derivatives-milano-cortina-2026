@@ -1,0 +1,2 @@
+"model","simulations","mean_WDD_agg","sd_WDD_agg","q05_WDD_agg","q50_WDD_agg","q95_WDD_agg","activation_probability","mean_payoff","actuarial_price","actuarial_price_mc_se","actuarial_price_ci_lower","actuarial_price_ci_upper"
+"Calendar corrected + winter-correlated innovations",10000,94.5204686713195,35.3622583761694,42.7725528837948,91.1797364477273,158.08815433486,0.4881,3040.75554050972,3025.58970898146,46.9152225760021,2933.6358727325,3117.54354523042

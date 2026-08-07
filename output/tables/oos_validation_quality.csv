@@ -1,0 +1,4 @@
+"station_code","first_date","last_date","observations","unique_dates","missing_temperature"
+"COR",2025-11-11,2026-02-28,110,110,2
+"JUV",2025-11-11,2026-02-28,110,110,0
+"RHO",2025-11-11,2026-02-28,110,110,4

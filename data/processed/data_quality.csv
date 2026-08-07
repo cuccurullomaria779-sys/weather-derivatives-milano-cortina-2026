@@ -1,0 +1,4 @@
+"station_code","station_name","first_date","last_date","observations","expected_days","missing_dates","missing_mean","missing_min","missing_max","duplicate_dates"
+"COR","Corsico-Viale Italia",2015-02-24,2025-11-10,3913,3913,0,19,19,19,0
+"JUV","Milano-Viale Juvara",2015-02-24,2025-11-10,3913,3913,0,35,35,35,0
+"RHO","Rho-Scalo-Fiorenza-Prato",2015-02-24,2025-11-10,3913,3913,0,16,16,16,0
